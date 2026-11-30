@@ -294,7 +294,7 @@ flowchart LR
 Necesitas una cuenta de ElevenLabs con un agente creado a partir de `agente/`, y Python 3.
 
 ```bash
-git clone https://github.com/cristobalolmedo-visualms/interactive-ecommerce-conversation-agent-lego.git
+git clone https://github.com/olmedcr-cmyk/interactive-ecommerce-conversation-agent-lego.git
 cd interactive-ecommerce-conversation-agent-lego
 cp .env.ejemplo .env.local          # rellena AGENT_ID y KB_ID
 export ELEVENLABS_API_KEY=...        # en tu terminal, nunca en el repositorio
@@ -401,6 +401,6 @@ El mismo patrón sirve para cualquier catálogo: un personaje con una voz clara,
 
 **Palabras clave:** comercio conversacional · venta por voz · asistente de compra con IA · agente de voz · ElevenLabs Agents · Claude · avatar 3D con three.js · avatar animado · proyecto de fan de LEGO · minifigura · tarjetas de producto · tarjetas deslizables · narrativa interactiva · constructor de ladrillos · Blender con Python · Cloudflare Workers
 
-Hecho por [Cris Olmedo](https://github.com/cristobalolmedo-visualms) · Proyecto de fan, sin relación con el Grupo LEGO
+Hecho por [Cris Olmedo](https://github.com/olmedcr-cmyk) · Proyecto de fan, sin relación con el Grupo LEGO
 
 </div>
