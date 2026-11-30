@@ -43,7 +43,7 @@
     transition:transform .5s cubic-bezier(.2,.95,.25,1.12),opacity .3s,filter .3s;filter:brightness(calc(1 - var(--n) * .14));
     animation:reparte .55s cubic-bezier(.2,.9,.25,1.1) backwards;animation-delay:calc(var(--n) * 70ms)}
   .carta:nth-child(even){--lado:-1} .carta[data-n="0"]{z-index:5} .carta[data-n="1"]{z-index:4;--sube:var(--avance)} .carta[data-n="2"]{z-index:3;--sube:var(--avance)} .carta[data-n="3"]{z-index:2;--sube:var(--avance)}
-  .carta:not([data-n="0"]){pointer-events:none;cursor:default} .carta[data-n="4"],.carta[data-n="5"],.carta[data-n="6"],.carta[data-n="7"]{opacity:0;z-index:1}
+  .carta:not([data-n="0"]){pointer-events:none;cursor:default} .carta:not([data-n="0"])>*{opacity:0;transition:opacity .25s} .carta[data-n="0"]>*{transition:opacity .25s .1s}   /* las de atrás se ven lisas: solo asoma el borde */ .carta[data-n="4"],.carta[data-n="5"],.carta[data-n="6"],.carta[data-n="7"]{opacity:0;z-index:1}
   .carta.coge{transition:none;cursor:grabbing} .carta.fuera{transition:transform .42s cubic-bezier(.4,0,.8,.4),opacity .42s;opacity:0;pointer-events:none}
   @keyframes reparte{from{opacity:0;transform:translateY(90px) scale(.86) rotate(calc(var(--lado) * 7deg))}}
   .carta .foto{background:#f3f3f3;border-radius:20px 20px 0 0;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden} .carta img{max-width:88%;max-height:88%;object-fit:contain;pointer-events:none}
@@ -52,7 +52,7 @@
   .carta strong{font-size:22px;margin:6px 0 10px}
   .carta a{display:block;text-align:center;text-decoration:none;background:#f7c600;color:#111;font-weight:700;border-radius:999px;padding:12px 16px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18);transition:transform .08s}
   .carta a:active{transform:translateY(2px)} .carta em{color:#777;font-size:11px;font-style:normal;text-align:center;margin-top:8px}
-  #pieMazo{margin:64px 0 0;text-align:center;color:#888;font-size:13px;transition:opacity .3s}
+  #pieMazo{margin:88px 0 0;text-align:center;color:#888;font-size:13px;transition:opacity .3s}
   #cierraProducto{position:absolute;right:-14px;top:-16px;width:34px;height:34px;border-radius:50%;border:0;cursor:pointer;background:#f7c600;color:#111;font:700 20px/1 system-ui;box-shadow:0 2px 0 rgba(0,0,0,.35),inset 0 -2px 2px rgba(0,0,0,.18);z-index:9}
   @media (max-height:700px){.carta .foto{aspect-ratio:16/9}}
   @media (prefers-reduced-motion:reduce){.carta{animation:none;transition:opacity .2s}}
